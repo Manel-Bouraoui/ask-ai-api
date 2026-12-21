@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+ai:
+  model: claude-opus-5-5
+  max-tokens: 16000
+  # low | medium | high | xhigh | max. Low keeps Q&A fast and cheap; raise for harder questions.
+  effort: low
+  system-prompt: >-
+    You answer questions from users of a public API. Give a direct, accurate answer
+    in plain prose. If you are unsure, say so rather than guessing.
